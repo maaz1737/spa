@@ -1,5 +1,5 @@
 import { Sparkles } from "lucide-react";
-import portrait from "@/assets/about-portrait.jpg";
+import portrait from "@/assets/about-portrait.png";
 
 export function About() {
   return (
